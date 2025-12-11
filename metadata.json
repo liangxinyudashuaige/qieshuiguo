@@ -1,0 +1,7 @@
+{
+  "name": "Gesture Fruit Slicer",
+  "description": "A web-based AR game where you slice fruits using hand gestures detected by your webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
